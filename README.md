@@ -4,6 +4,8 @@
 
 This project explores customer demographics, purchasing behaviour and historical marketing campaign responses using the Superstore Marketing Campaign Dataset.
 
+Data source: https://www.kaggle.com/datasets/ahsan81/superstore-marketing-campaign-dataset
+
 The objective is to identify customer characteristics and behavioural patterns associated with campaign acceptance, understand customer purchasing behaviour and develop data-driven recommendations for future marketing strategies.
 
 ## Business Objectives
@@ -44,7 +46,3 @@ The project follows an end-to-end analytical workflow:
 ## Important Limitations
 
 This dataset contains historical customer-level information. Findings will be interpreted as observational associations rather than causal evidence of marketing effectiveness. Campaign profitability and incremental return on investment cannot be established without additional cost and experimental data.
-
-## Project Status
-
-Stage 1: Project definition and dataset audit in progress.
