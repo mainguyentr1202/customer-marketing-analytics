@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+*.pyc
+.DS_Store
+
+# Exclude raw data until redistribution rights are checked
+data/raw/*
+!data/raw/.gitkeep
+
+# Temporary files
+*.log
